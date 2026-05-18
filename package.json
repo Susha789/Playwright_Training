@@ -1,0 +1,18 @@
+{
+  "name": "playwright-assessment",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript assessment — Exercise 1: Login Flow automation",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^25.8.0",
+    "typescript": "^5.0.0"
+  }
+}
